@@ -47,6 +47,8 @@ dependencies {
 
     implementation(platform(libs.androidx.compose.bom))
 
+    implementation(libs.coil)
+    implementation(libs.coil.engine)
     implementation(libs.androidx.ui)
     implementation(libs.androidx.ui.graphics)
     implementation(libs.androidx.ui.tooling.preview)
@@ -57,7 +59,7 @@ dependencies {
     implementation(libs.hilt.android)
     implementation(libs.hilt.navigation.compose)
 
-    ksp(libs.hilt.compiler) // ✅ FIXED (IMPORTANT)
+    ksp(libs.hilt.compiler)
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
